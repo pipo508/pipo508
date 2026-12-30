@@ -7,11 +7,24 @@ I turn business needs into systems people use every day. I'm a Computer Engineer
 
 ### Featured work
 
-**[Talento](https://github.com/pipo508/talento-showcase)**: the AI recruiting platform that shows its evidence. It turns résumés into searchable profiles, finds people from a plain-language request and backs every match with a quote from the résumé. The models run on local hardware.
-
-<a href="https://github.com/pipo508/talento-showcase"><img src="https://raw.githubusercontent.com/pipo508/talento-showcase/main/images/search.jpg" width="100%" alt="Talento: search results with the résumé quotes that prove each match"></a>
-
-`Node.js` `React` `PostgreSQL + pgvector` `Python` `Ollama` · [Watch the 50-second demo](https://github.com/pipo508/talento-showcase#demo)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/pipo508/talento-showcase"><img src="https://raw.githubusercontent.com/pipo508/talento-showcase/main/images/search.jpg" alt="Talento: search results with the résumé quotes that prove each match"></a>
+<h4><a href="https://github.com/pipo508/talento-showcase">Talento</a></h4>
+<p><b>The AI recruiting platform that shows its evidence.</b> Finds people from a plain-language request and backs every match with a quote from the résumé, using local models.</p>
+<p><code>Node.js</code> <code>React</code> <code>pgvector</code> <code>Python</code> <code>Ollama</code></p>
+<p><a href="https://github.com/pipo508/talento-showcase#demo">Watch the 50-second demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/pipo508/folio-showcase"><img src="https://raw.githubusercontent.com/pipo508/folio-showcase/main/images/reconciliation.jpg" alt="Folio: differences between tax records and the ERP, sorted by priority"></a>
+<h4><a href="https://github.com/pipo508/folio-showcase">Folio</a></h4>
+<p><b>Does your ERP match the tax records?</b> Reads supplier invoices, checks them against tax records and shows the exact error and its cause.</p>
+<p><code>Node.js</code> <code>React</code> <code>PostgreSQL</code> <code>Python</code></p>
+<p><a href="https://github.com/pipo508/folio-showcase#demo">Watch the 50-second demo</a></p>
+</td>
+</tr>
+</table>
 
 ### What I've built
 
