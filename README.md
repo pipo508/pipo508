@@ -5,6 +5,14 @@
 
 I turn business needs into systems people use every day. I'm a Computer Engineer working for a group of companies in Mendoza, Argentina (internet, agribusiness, signage), where I build from scratch the tools each team needs: I sit down with whoever has the problem, write the spec, build it and stay with it until it's part of their routine.
 
+### Featured work
+
+**[Talento](https://github.com/pipo508/talento-showcase)**: the AI recruiting platform that shows its evidence. It turns résumés into searchable profiles, finds people from a plain-language request and backs every match with a quote from the résumé. The models run on local hardware.
+
+<a href="https://github.com/pipo508/talento-showcase"><img src="https://raw.githubusercontent.com/pipo508/talento-showcase/main/images/search.jpg" width="100%" alt="Talento: search results with the résumé quotes that prove each match"></a>
+
+`Node.js` `React` `PostgreSQL + pgvector` `Python` `Ollama` · [Watch the 50-second demo](https://github.com/pipo508/talento-showcase#demo)
+
 ### What I've built
 
 | The problem | What I did |
@@ -32,7 +40,7 @@ In the code: strict TypeScript, layered architecture, tests against a real datab
 
 ### About these repos
 
-My work code is private to the company. What's public here are university projects from when I was learning.
+My work code is private to the company, so I publish showcases instead: demo, architecture and engineering decisions, with fictional data. The rest are university and personal projects from when I was learning.
 
 ---
 
