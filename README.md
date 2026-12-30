@@ -57,4 +57,4 @@ My work code is private to the company, so I publish showcases instead: demo, ar
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/jesusverdini/) · [verdini.jesus@gmail.com](mailto:verdini.jesus@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jesusverdini/)
